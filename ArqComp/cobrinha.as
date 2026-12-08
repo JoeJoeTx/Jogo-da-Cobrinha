@@ -50,7 +50,7 @@ DirecaoAtual		WORD	RIGHT
 
 ;Tamanho declarado do buffer para suportar a cobra preenchendo toda a area (78 * 20)
 SnakeLinha			TAB 	1560d
-SnakeColuna			TAB 	1560d 
+SnakeColuna			TAB 	1560d
 
 ProxLinha           WORD    0d
 ProxColuna          WORD    0d
